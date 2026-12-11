@@ -1,0 +1,125 @@
+.adm-wrap {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 16px 16px 64px;
+}
+
+.adm-top-inner {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 10px 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+nav.tabs {
+  position: sticky;
+  top: 58px;
+  z-index: 35;
+  background: #fff;
+  border-bottom: 1px solid var(--line);
+  overflow-x: auto;
+}
+
+.tabs-inner {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 12px;
+  display: flex;
+  gap: 4px;
+  white-space: nowrap;
+}
+
+.tab-btn {
+  background: transparent;
+  border: 0;
+  border-bottom: 3px solid transparent;
+  padding: 11px 14px;
+  font-size: 14.5px;
+  font-weight: 700;
+  color: var(--muted);
+  cursor: pointer;
+}
+.tab-btn.on {
+  color: var(--pri);
+  border-bottom-color: var(--acc);
+}
+
+.adm-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+.adm-stat {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 12px 14px;
+}
+.adm-stat .n { font-size: 26px; font-weight: 800; color: var(--pri); line-height: 1.15; }
+.adm-stat .l { font-size: 13px; color: var(--muted); margin-top: 2px; }
+
+.tbl-wrap { overflow-x: auto; }
+table.tbl {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14.5px;
+}
+table.tbl th, table.tbl td {
+  text-align: left;
+  padding: 9px 10px;
+  border-bottom: 1px solid var(--line);
+  vertical-align: top;
+}
+table.tbl th {
+  font-size: 13px;
+  color: var(--muted);
+  background: #faf9f5;
+}
+
+.code-big {
+  font-size: 46px;
+  font-weight: 800;
+  letter-spacing: 5px;
+  color: var(--pri);
+  background: var(--pri-soft);
+  padding: 12px 20px;
+  border-radius: 14px;
+  display: inline-block;
+  margin: 6px 0;
+}
+
+.bar-chart {
+  display: flex;
+  align-items: flex-end;
+  gap: 6px;
+  height: 120px;
+  padding-top: 16px;
+}
+.bar-col {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+}
+.bar-fill {
+  width: 100%;
+  max-width: 28px;
+  background: var(--pri-2);
+  border-radius: 6px 6px 0 0;
+  min-height: 4px;
+}
+
+.split-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+@media (max-width: 760px) {
+  .split-2 { grid-template-columns: 1fr; }
+}

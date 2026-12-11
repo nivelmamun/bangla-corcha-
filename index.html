@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="bn">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>বাংলা চর্চা — এইচএসসি ২০২৭ ও ২০২৮ অনুশীলন</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Noto+Sans+Bengali:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/app.css" />
+</head>
+<body>
+  <header class="top">
+    <div class="top-inner">
+      <button class="brand-btn" id="btn-home" title="প্রথম পাতা">📖</button>
+      <div class="brand-meta">
+        <div class="brand-title">
+          <span id="hdr-title">বাংলা চর্চা</span>
+          <span class="sync-dot" id="sync-dot" title="সিঙ্ক অবস্থা"></span>
+        </div>
+        <div class="brand-sub" id="hdr-sub">এইচএসসি ২০২৭–২০২৮ সিলেবাস (বাংলা ১ম ও ২য় পত্র)</div>
+      </div>
+      <button class="pill-btn" id="btn-auth">লগইন</button>
+    </div>
+  </header>
+
+  <main class="wrap" id="app">
+    <div class="card">লোড হচ্ছে…</div>
+  </main>
+
+  <nav class="bnav" id="bnav">
+    <div class="bnav-inner">
+      <button data-route="#/"><span class="bic">🏠</span><span>প্রথম পাতা</span></button>
+      <button data-route="#/wb"><span class="bic">📕</span><span>ভুলের খাতা</span></button>
+      <button data-route="#/progress"><span class="bic">📈</span><span>অগ্রগতি</span></button>
+      <button data-route="#/test"><span class="bic">🔑</span><span>স্যারের টেস্ট</span></button>
+    </div>
+  </nav>
+
+  <script src="js/config.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/lessons.js"></script>
+  <script src="js/seed_data.js"></script>
+  <script src="js/supabase_api.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
