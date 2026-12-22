@@ -1,47 +1,43 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="bn">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-  <title>বাংলা চর্চা — এইচএসসি ২০২৭ ও ২০২৮ অনুশীলন</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Noto+Sans+Bengali:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="css/app.css" />
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#15803d">
+<title>বাংলা চর্চা</title>
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="style.css">
+<script>/* পাতা আঁকার আগেই দিন/রাতের রং ঠিক করা, যাতে ঝলক না দেখা যায় */
+(function(){try{var t=JSON.parse(localStorage.getItem('bc_theme')||'null');if(t!=='light'&&t!=='dark')t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
 </head>
 <body>
-  <header class="top">
-    <div class="top-inner">
-      <button class="brand-btn" id="btn-home" title="প্রথম পাতা">📖</button>
-      <div class="brand-meta">
-        <div class="brand-title">
-          <span id="hdr-title">বাংলা চর্চা</span>
-          <span class="sync-dot" id="sync-dot" title="সিঙ্ক অবস্থা"></span>
-        </div>
-        <div class="brand-sub" id="hdr-sub">এইচএসসি ২০২৭–২০২৮ সিলেবাস (বাংলা ১ম ও ২য় পত্র)</div>
-      </div>
-      <button class="pill-btn" id="btn-auth">লগইন</button>
-    </div>
-  </header>
-
-  <main class="wrap" id="app">
-    <div class="card">লোড হচ্ছে…</div>
-  </main>
-
-  <nav class="bnav" id="bnav">
-    <div class="bnav-inner">
-      <button data-route="#/"><span class="bic">🏠</span><span>প্রথম পাতা</span></button>
-      <button data-route="#/wb"><span class="bic">📕</span><span>ভুলের খাতা</span></button>
-      <button data-route="#/progress"><span class="bic">📈</span><span>অগ্রগতি</span></button>
-      <button data-route="#/test"><span class="bic">🔑</span><span>স্যারের টেস্ট</span></button>
-    </div>
-  </nav>
-
-  <script src="js/config.js"></script>
-  <script src="js/common.js"></script>
-  <script src="js/lessons.js"></script>
-  <script src="js/seed_data.js"></script>
-  <script src="js/supabase_api.js"></script>
-  <script src="js/app.js"></script>
+<header class="top"><div class="in">
+  <button class="home" onclick="location.hash='#/'" aria-label="প্রথম পাতা">
+    <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5V5a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v14.5"/><path d="M4 19.5A1.5 1.5 0 0 0 5.5 21H20"/><path d="M8 7h8M8 11h6"/></svg>
+  </button>
+  <div><h1 id="appname">বাংলা চর্চা</h1><div class="sub" id="college">একাদশ-দ্বাদশ শ্রেণি · বাংলা ১ম ও ২য় পত্র</div></div>
+  <button class="acct" id="acct" onclick="location.hash='#/me'">লগইন</button>
+  <button class="icb" id="themeBtn" aria-label="দিন/রাতের রং বদলাও" title="দিন/রাতের রং">🌙</button>
+</div></header>
+<main class="wrap" id="view"><div class="center" style="padding:40px"><span class="spin"></span></div></main>
+<nav class="bottom" id="nav">
+  <a href="#/" data-r=""><span class="i">🏠</span>প্রথম পাতা</a>
+  <a href="#/wb" data-r="wb"><span class="i">📕</span>ভুলের খাতা<span class="b" id="wbn" hidden></span></a>
+  <a href="#/progress" data-r="progress"><span class="i">📈</span>অগ্রগতি</a>
+  <a href="#/test" data-r="test"><span class="i">🔑</span>স্যারের টেস্ট</a>
+</nav>
+<script src="config.js"></script>
+<script src="common.js"></script>
+<script src="lessons.js"></script>
+<script src="app-core.js"></script>
+<script src="app-game.js"></script>
+<script src="app-home.js"></script>
+<script src="app-run.js"></script>
+<script src="app-me.js"></script>
+<script src="app-test.js"></script>
+<script src="app-main.js"></script>
 </body>
 </html>
